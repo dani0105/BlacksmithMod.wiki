@@ -6,7 +6,7 @@ Enlaces de interés
 
 
 # **English**
-Welcome to the _** Blacksmith Mod **_ wiki. Blacksmith is a mod that adds a new blacksmithing system to the game. At the moment the mod is still in development in version 1.0, if you are a programmer with knowledge of java and Forge, and you can help in the development of the mod, they would be of great help!
+Welcome to the _**Blacksmith Mod**_ wiki. Blacksmith is a mod that adds a new blacksmithing system to the game. At the moment the mod is still in development in version 1.0, if you are a programmer with knowledge of java and Forge, and you can help in the development of the mod, they would be of great help!
 
 Links of interest
 * [Recipes](https://github.com/dani0105/BlacksmithMod/wiki/Recipes)
