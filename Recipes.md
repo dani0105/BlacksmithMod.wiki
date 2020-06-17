@@ -11,5 +11,6 @@ The mod adds a new anvil and a blacksmith hammer, its use is simple, you just pu
 
 ![Iron Horse Armor](https://github.com/dani0105/BlacksmithMod/blob/master/src/main/resources/assets/blacksmithmod/textures/gui/book_image/iron_horse_armor_recipe.png) ![Gold Horse Armor](https://github.com/dani0105/BlacksmithMod/blob/master/src/main/resources/assets/blacksmithmod/textures/gui/book_image/gold_horse_armor_recipe.png) ![Diamond Horse Armor](https://github.com/dani0105/BlacksmithMod/blob/master/src/main/resources/assets/blacksmithmod/textures/gui/book_image/diamond_horse_armor_recipe.png) 
 
+![saddle recipe](https://github.com/dani0105/BlacksmithMod/blob/master/src/main/resources/assets/blacksmithmod/textures/gui/book_image/saddle_recipe.png)
 
 
